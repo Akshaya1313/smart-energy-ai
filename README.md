@@ -1,8 +1,7 @@
 <div align="center">
 
 # ⚡ Smart Energy AI
-### Autonomous Microgrid Intelligence & Prosumer Clean Energy Platform
-
+### Deep Learning Platform for Household Energy Forecasting, Anomaly Detection & Carbon Tracking
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg?style=flat&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![React](https://img.shields.io/badge/React-19.0+-61DAFB.svg?style=flat&logo=react&logoColor=black)](https://react.dev)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.16+-FF6F00.svg?style=flat&logo=tensorflow&logoColor=white)](https://tensorflow.org)
